@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Personal Portfolio Website">
+    <meta name="author" content="Ashton Jay">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Ashton Jay M. Dumaplin</h1>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr>
+    </header>
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello, I am an aspiring web developer currenly learning HTML. This is my personal portfolio website created as part of my activity.</p>
+        <img src="profile-pic.jpg" alt="My Profile Picture" width="200" height="200">
+        <hr>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <table border="1" cellpadding="10" cellspacing="0">
+            <tr>
+                <th>Year</th>
+                <th>School</th>
+                <th>Course/Level</th>
+            </tr>
+            <tr>
+                <td>2020-2022</td>
+                <td>Polytechnic College of Botolan</td>
+                <td>STEM Strand</td>
+            </tr>
+            <tr>
+                <td>2022-Present</td>
+                <td>Polytechnic College of Botolan</td>
+                <td>Bachelor of Science Information Technology</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML Basics</li>
+            <li>Table Creation</li>
+            <li>Form Handling</li>
+            <li>Embedding Multimedia</li>
+            <li>Java Basics</li>
+            <li>Python Basics</li>
+        </ul>
+        <hr>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <article>
+            <h3>Sample Projects</h3>
+            <p>This project shows I can embed videos and other multimedia in a webpage.</p>
+    <!--My number 1 concern with these is always credibility and whether or not im able/allowed to post it to any of muh stuff-->
+    <!--I'll try to find something if i can otherwise...-->
+            <iframe width="400" height="250" src="https://youtu.be/dQw4w9WgXcQ?si=4WQNcgs5vUsUMCLh"></iframe>
+            
+        </article>
+    </section>
+    <!--If you ask me i think i am more of a feedback person. i need decent amount ideas at times.-->
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="message">Message:</label>
+            <textarea type="message" name="message" rows="5" cols="30"></textarea><br><br>
+
+            <input type="radio" id="general" name="inquiry" value="general">
+            <label for="general">General</label><br>
+            <input type="radio" id="academic" name="inquiry" value="academic">
+            <label for="academic">Academic</label><br>
+            <input type="radio" id="project" name="inquiry" value="project">
+            <label for="project">Project</label>
+            <input type="submit" value="Send">
+        </form>
+        <hr>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Ashton Jay Dumaplin. All rigts reserved.</p>
+    </footer>
+</body>
